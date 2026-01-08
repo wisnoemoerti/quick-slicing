@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+  /* Custom colors */
+  --color-text-primary: #1f2128;
+  --color-button-primary: #ffce22;
+  --color-button-hover: #ffd84d;
+  --color-checkbox-active: #2469f6;
+  --color-checkbox-active-hover: #5087f8;
+  --color-checkbox-border: #e3e3e3;
+  --color-checkbox-border-hover: #bdbdbd;
+  --color-divider: #f5f5f5;
+  --color-bg-light: #f5f5f5;
+}
+
+html,
+body {
+  @apply bg-white;
+}

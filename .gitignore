@@ -1,0 +1,11 @@
+.DS_Store
+.env
+/node_modules/
+
+# React Router
+/.react-router/
+/build/
+
+
+#Ignore vscode AI rules
+.github/instructions/codacy.instructions.md
